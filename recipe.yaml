@@ -1,0 +1,60 @@
+$engine: 3
+$onesync: on
+name: RSG Framework
+version: 0.1.0
+author: RexShack
+description: FiveM server with rsg-core, rsg-character, rsg-inventory and oxmysql.
+
+tasks:
+  # Database first, as it is the most likely step to fail
+  - action: connect_database
+
+  # Base cfx resources
+  - action: download_github
+    src: https://github.com/citizenfx/cfx-server-data
+    ref: c6afa3909c763e3327ed76825e78453286c99f05
+    subpath: resources
+    dest: ./resources
+  - action: remove_path
+    path: ./resources/[gameplay]/chat
+
+  # oxmysql
+  - action: download_file
+    url: https://github.com/overextended/oxmysql/releases/latest/download/oxmysql.zip
+    path: ./tmp/oxmysql.zip
+  - action: unzip
+    src: ./tmp/oxmysql.zip
+    dest: ./resources/[standalone]
+
+  # RSG Framework
+  - action: download_github
+    src: https://github.com/Rexshack-RedM/rsg-framework
+    ref: main
+    dest: ./tmp/rsg
+  - action: ensure_dir
+    path: ./resources/[rsg]
+  - action: move_path
+    src: ./tmp/rsg/rsg-core
+    dest: ./resources/[rsg]/rsg-core
+  - action: move_path
+    src: ./tmp/rsg/rsg-character
+    dest: ./resources/[rsg]/rsg-character
+  - action: move_path
+    src: ./tmp/rsg/rsg-inventory
+    dest: ./resources/[rsg]/rsg-inventory
+  - action: move_path
+    src: ./tmp/rsg/server.cfg
+    dest: ./server.cfg
+  - action: replace_string
+    file: ./server.cfg
+    search: 'RSG_DB_CONNECTION'
+    replace: '{{dbConnectionString}}'
+
+  # Database tables
+  - action: query_database
+    file: ./resources/[rsg]/rsg-core/sql/rsg-core.sql
+  - action: query_database
+    file: ./resources/[rsg]/rsg-inventory/sql/rsg-inventory.sql
+
+  - action: remove_path
+    path: ./tmp
