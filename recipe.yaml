@@ -3,7 +3,7 @@ $onesync: on
 name: RSG Framework
 version: 0.1.0
 author: RexShack
-description: FiveM server with rsg-core, rsg-character, rsg-inventory and oxmysql.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory and oxmysql.
 
 tasks:
   # Database first, as it is the most likely step to fail
