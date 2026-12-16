@@ -1,7 +1,7 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.2.0
+version: 1.3.0
 author: RexShack
 description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice and oxmysql.
 
@@ -53,6 +53,12 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-voice
     ref: main
     dest: ./resources/[rsg]/rsg-voice
+  - action: waste_time
+    seconds: 3
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-hud
+    ref: main
+    dest: ./resources/[rsg]/rsg-hud
 
   # Server config
   - action: download_file

@@ -5,7 +5,7 @@
 |---|---|
 | mapmanager | citizenfx/cfx-server-data, pinned commit |
 | oxmysql | latest overextended/oxmysql release |
-| rsg-core, rsg-character, rsg-inventory, rsg-voice | Rexshack-FiveM, `main` branch |
+| rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-hud | Rexshack-FiveM, `main` branch |
 | server.cfg | Rexshack-FiveM/txAdminRecipe, `main` branch |
 
 All Rexshack-FiveM repos must be public, with `fxmanifest.lua` at the repo root.

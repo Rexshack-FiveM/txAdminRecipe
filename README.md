@@ -2,7 +2,7 @@
 
 > **For FiveM for GTA V Enhanced only** (`cfx-server`), not FiveM Legacy. Not yet tested on a live server.
 
-Installs mapmanager, the latest oxmysql, rsg-voice, rsg-core, rsg-character, rsg-inventory, the database tables and server.cfg.
+Installs mapmanager, the latest oxmysql, rsg-voice, rsg-core, rsg-character, rsg-inventory, rsg-hud, the database tables and server.cfg.
 
 ## Voice
 rsg-voice uses Enhanced's server-side voice API, so server.cfg only needs `voice_internal`.
@@ -16,7 +16,7 @@ Use a new, empty server data folder and database.
 4. Save and start the server.
 
 ## Manual install
-1. Put `mapmanager`, `oxmysql`, `rsg-voice`, `rsg-core`, `rsg-character` and `rsg-inventory` in `resources`.
+1. Put `mapmanager`, `oxmysql`, `rsg-voice`, `rsg-core`, `rsg-character`, `rsg-inventory` and `rsg-hud` in `resources`.
 2. Import `rsg-core/sql/rsg-core.sql` and `rsg-inventory/sql/rsg-inventory.sql` (optional: the tables are also created automatically).
 3. Copy `server.cfg`, replacing the `{{...}}` values and `RSG_DB_CONNECTION`.
 
