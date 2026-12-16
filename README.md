@@ -1,23 +1,23 @@
-# RSG Framework
+# RSG Framework txAdmin recipe
 
-> **Platform: FiveM for GTA V Enhanced only.** You need the Enhanced server (Cfx Server, `cfx-server`), and players need GTA V Enhanced and the FiveM for GTA V Enhanced client. This is not built for FiveM Legacy. Enhanced is in early access, and the framework has not yet been tested on a live server.
+> **For FiveM for GTA V Enhanced only** (`cfx-server`), not FiveM Legacy. Not yet tested on a live server.
 
-A basic framework for FiveM for GTA V Enhanced: rsg-core, rsg-character and rsg-inventory. Requires oxmysql.
+Installs mapmanager, the latest oxmysql, rsg-core, rsg-character, rsg-inventory, the database tables and server.cfg.
 
-## Install with txAdmin
-Download the server from the FiveM docs server download page, choosing the **FiveM for GTAV Enhanced** platform (not the Legacy FXServer files), then start `cfx-server` and open txAdmin. The recipe has not yet been tested on Enhanced.
-
+## Install
 Use a new, empty server data folder and database.
 
 1. In txAdmin setup choose **Remote URL Template**.
-2. Paste `https://raw.githubusercontent.com/Rexshack-RedM/rsg-framework/main/recipe.yaml`
+2. Paste `https://raw.githubusercontent.com/Rexshack-FiveM/txAdminRecipe/main/recipe.yaml`
 3. Enter your license key and database details, then run the recipe.
 4. Save and start the server.
 
-The recipe installs the cfx base resources, the latest oxmysql, the three RSG resources, the database tables and server.cfg.
-
 ## Manual install
-See the README.md and DOCS.md inside each resource.
+1. Put `mapmanager`, `oxmysql`, `rsg-core`, `rsg-character` and `rsg-inventory` in `resources`.
+2. Import `rsg-core/sql/rsg-core.sql` and `rsg-inventory/sql/rsg-inventory.sql` (optional: the tables are also created automatically).
+3. Copy `server.cfg`, replacing the `{{...}}` values and `RSG_DB_CONNECTION`.
+
+See DOCS.md for what the recipe needs.
 
 ## Support
 - https://buymeacoffee.com/rexshack

@@ -1,0 +1,14 @@
+# Recipe documentation
+
+## Sources
+| Resource | Source |
+|---|---|
+| mapmanager | citizenfx/cfx-server-data, pinned commit |
+| oxmysql | latest overextended/oxmysql release |
+| rsg-core, rsg-character, rsg-inventory | Rexshack-FiveM, `main` branch |
+| server.cfg | Rexshack-FiveM/txAdminRecipe, `main` branch |
+
+All Rexshack-FiveM repos must be public, with `fxmanifest.lua` at the repo root.
+
+## Updating
+Push resource changes to `main`; new installs pick them up. Raise `version` in `recipe.yaml` when the recipe changes.

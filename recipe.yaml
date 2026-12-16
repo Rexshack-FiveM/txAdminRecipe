@@ -1,7 +1,7 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 0.1.0
+version: 1.0.0
 author: RexShack
 description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory and oxmysql.
 
@@ -9,14 +9,18 @@ tasks:
   # Database first, as it is the most likely step to fail
   - action: connect_database
 
-  # Base cfx resources
+  - action: ensure_dir
+    path: ./resources
+
+  # Base cfx resource
   - action: download_github
     src: https://github.com/citizenfx/cfx-server-data
-    ref: c6afa3909c763e3327ed76825e78453286c99f05
+    ref: bb4991a608977650e59c647961dcf39d7ea98599
     subpath: resources
-    dest: ./resources
-  - action: remove_path
-    path: ./resources/[gameplay]/chat
+    dest: ./tmp/cfx
+  - action: move_path
+    src: ./tmp/cfx/[managers]/mapmanager
+    dest: ./resources/[cfx]/mapmanager
 
   # oxmysql
   - action: download_file
@@ -26,25 +30,28 @@ tasks:
     src: ./tmp/oxmysql.zip
     dest: ./resources/[standalone]
 
-  # RSG Framework
+  # RSG Framework (pauses avoid GitHub rate limits)
   - action: download_github
-    src: https://github.com/Rexshack-RedM/rsg-framework
+    src: https://github.com/Rexshack-FiveM/rsg-core
     ref: main
-    dest: ./tmp/rsg
-  - action: ensure_dir
-    path: ./resources/[rsg]
-  - action: move_path
-    src: ./tmp/rsg/rsg-core
     dest: ./resources/[rsg]/rsg-core
-  - action: move_path
-    src: ./tmp/rsg/rsg-character
+  - action: waste_time
+    seconds: 3
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-character
+    ref: main
     dest: ./resources/[rsg]/rsg-character
-  - action: move_path
-    src: ./tmp/rsg/rsg-inventory
+  - action: waste_time
+    seconds: 3
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-inventory
+    ref: main
     dest: ./resources/[rsg]/rsg-inventory
-  - action: move_path
-    src: ./tmp/rsg/server.cfg
-    dest: ./server.cfg
+
+  # Server config
+  - action: download_file
+    url: https://raw.githubusercontent.com/Rexshack-FiveM/txAdminRecipe/main/server.cfg
+    path: ./server.cfg
   - action: replace_string
     file: ./server.cfg
     search: 'RSG_DB_CONNECTION'
