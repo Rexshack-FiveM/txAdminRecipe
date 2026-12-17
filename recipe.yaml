@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.3.0
+version: 1.4.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice and oxmysql.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, oxmysql and bob74_ipl.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -30,35 +30,41 @@ tasks:
     src: ./tmp/oxmysql.zip
     dest: ./resources/[standalone]
 
+  # bob74_ipl (map interiors)
+  - action: download_github
+    src: https://github.com/qbcore-fivem/bob74_ipl
+    ref: master
+    dest: ./resources/[standalone]/bob74_ipl
+
   # RSG Framework (pauses avoid GitHub rate limits)
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-core
     ref: main
-    dest: ./resources/[rsg]/rsg-core
+    dest: ./resources/[framework]/rsg-core
   - action: waste_time
     seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-character
     ref: main
-    dest: ./resources/[rsg]/rsg-character
+    dest: ./resources/[framework]/rsg-character
   - action: waste_time
     seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-inventory
     ref: main
-    dest: ./resources/[rsg]/rsg-inventory
+    dest: ./resources/[framework]/rsg-inventory
   - action: waste_time
     seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-voice
     ref: main
-    dest: ./resources/[rsg]/rsg-voice
+    dest: ./resources/[framework]/rsg-voice
   - action: waste_time
     seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-hud
     ref: main
-    dest: ./resources/[rsg]/rsg-hud
+    dest: ./resources/[framework]/rsg-hud
 
   # Server config
   - action: download_file
@@ -71,9 +77,9 @@ tasks:
 
   # Database tables
   - action: query_database
-    file: ./resources/[rsg]/rsg-core/sql/rsg-core.sql
+    file: ./resources/[framework]/rsg-core/sql/rsg-core.sql
   - action: query_database
-    file: ./resources/[rsg]/rsg-inventory/sql/rsg-inventory.sql
+    file: ./resources/[framework]/rsg-inventory/sql/rsg-inventory.sql
 
   - action: remove_path
     path: ./tmp
