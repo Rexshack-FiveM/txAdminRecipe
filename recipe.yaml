@@ -32,9 +32,9 @@ tasks:
 
   # bob74_ipl (map interiors)
   - action: download_github
-    src: https://github.com/qbcore-fivem/bob74_ipl
+    src: https://github.com/Bob74/bob74_ipl
     ref: master
-    dest: ./resources/[standalone]/bob74_ipl
+    dest: ./resources/[mapping]/bob74_ipl
 
   # RSG Framework (pauses avoid GitHub rate limits)
   - action: download_github
