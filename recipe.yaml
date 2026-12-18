@@ -1,7 +1,7 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.4.0
+version: 1.5.0
 author: RexShack
 description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, oxmysql and bob74_ipl.
 
@@ -75,9 +75,13 @@ tasks:
     search: 'RSG_DB_CONNECTION'
     replace: '{{dbConnectionString}}'
 
-  # Database tables
+  # Database tables: every table the framework uses (rsg_characters, rsg_outfits, rsg_stashes).
+  # rsg-core first, as rsg-character cleans rsg_outfits against rsg_characters.
+  # rsg-hud and rsg-voice have no tables.
   - action: query_database
     file: ./resources/[framework]/rsg-core/sql/rsg-core.sql
+  - action: query_database
+    file: ./resources/[framework]/rsg-character/sql/rsg-character.sql
   - action: query_database
     file: ./resources/[framework]/rsg-inventory/sql/rsg-inventory.sql
 

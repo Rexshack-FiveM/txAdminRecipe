@@ -16,3 +16,6 @@ All Rexshack-FiveM repos must be public, with `fxmanifest.lua` at the repo root.
 
 ## Updating
 Push resource changes to `main`; new installs pick them up. Raise `version` in `recipe.yaml` when the recipe changes.
+
+## Database
+The recipe imports every table the framework uses, in this order: `rsg-core/sql/rsg-core.sql` (`rsg_characters`), `rsg-character/sql/rsg-character.sql` (`rsg_outfits`), `rsg-inventory/sql/rsg-inventory.sql` (`rsg_stashes`). rsg-hud and rsg-voice have no tables. The resources also create their tables on start, so the import is a safety net. When a resource gains a table, add its `sql` file and a `query_database` step here.
