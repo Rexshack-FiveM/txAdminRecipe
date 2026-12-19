@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.5.0
+version: 1.5.1
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, oxmysql and bob74_ipl.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, oxmysql and bob74_ipl.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -65,6 +65,12 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-hud
     ref: main
     dest: ./resources/[framework]/rsg-hud
+  - action: waste_time
+    seconds: 3
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-phone
+    ref: main
+    dest: ./resources/[framework]/rsg-phone
 
   # Server config
   - action: download_file
@@ -77,13 +83,15 @@ tasks:
 
   # Database tables: every table the framework uses (rsg_characters, rsg_outfits, rsg_stashes).
   # rsg-core first, as rsg-character cleans rsg_outfits against rsg_characters.
-  # rsg-hud and rsg-voice have no tables.
+  # rsg-phone adds the rsg_phone_* tables. rsg-hud and rsg-voice have no tables.
   - action: query_database
     file: ./resources/[framework]/rsg-core/sql/rsg-core.sql
   - action: query_database
     file: ./resources/[framework]/rsg-character/sql/rsg-character.sql
   - action: query_database
     file: ./resources/[framework]/rsg-inventory/sql/rsg-inventory.sql
+  - action: query_database
+    file: ./resources/[framework]/rsg-phone/sql/rsg-phone.sql
 
   - action: remove_path
     path: ./tmp
