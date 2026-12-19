@@ -3,7 +3,7 @@ $onesync: on
 name: RSG Framework
 version: 1.6.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, oxmysql and bob74_ipl.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, oxmysql and bob74_ipl.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -105,6 +105,10 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-target
     ref: main
     dest: ./resources/[framework]/rsg-target
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-fuel
+    ref: main
+    dest: ./resources/[framework]/rsg-fuel
 
   # Server config
   - action: download_file
