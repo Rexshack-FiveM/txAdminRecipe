@@ -3,7 +3,7 @@ $onesync: on
 name: RSG Framework
 version: 1.6.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-banking, oxmysql and bob74_ipl.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-banking, rsg-admin, oxmysql and bob74_ipl.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -81,6 +81,10 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-banking
     ref: main
     dest: ./resources/[framework]/rsg-banking
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-admin
+    ref: main
+    dest: ./resources/[framework]/rsg-admin
 
   # Server config
   - action: download_file
@@ -93,7 +97,7 @@ tasks:
 
   # Database tables: every table the framework uses (rsg_characters, rsg_outfits, rsg_stashes).
   # rsg-core first, as rsg-character cleans rsg_outfits against rsg_characters.
-  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds rsg_banking_transactions. rsg-hud, rsg-voice and rsg-taxi have no tables.
+  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds rsg_banking_transactions. rsg-admin adds rsg_admin_bans and rsg_admin_logs. rsg-hud, rsg-voice and rsg-taxi have no tables.
   - action: query_database
     file: ./resources/[framework]/rsg-core/sql/rsg-core.sql
   - action: query_database
@@ -104,6 +108,8 @@ tasks:
     file: ./resources/[framework]/rsg-phone/sql/rsg-phone.sql
   - action: query_database
     file: ./resources/[framework]/rsg-banking/sql/rsg-banking.sql
+  - action: query_database
+    file: ./resources/[framework]/rsg-admin/sql/rsg-admin.sql
 
   - action: remove_path
     path: ./tmp
