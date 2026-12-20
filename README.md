@@ -2,7 +2,7 @@
 
 > **For FiveM for GTA V Enhanced only** (`cfx-server`), not FiveM Legacy. Not yet tested on a live server.
 
-Installs mapmanager, the latest oxmysql, bob74_ipl, rsg-voice, rsg-core, rsg-character, rsg-inventory, rsg-hud, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, all database tables (rsg_characters, rsg_outfits, rsg_stashes, rsg_items, rsg_phone_*, rsg_banking_transactions, rsg_economy_*, rsg_anticheat_log, rsg_dealership_*, rsg_admin_bans, rsg_admin_logs) and server.cfg.
+Installs mapmanager, the latest oxmysql, bob74_ipl, rsg-voice, rsg-core, rsg-character, rsg-inventory, rsg-hud, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, all database tables (rsg_characters, rsg_core_settings, rsg_outfits, rsg_stashes, rsg_items, rsg_phone_*, rsg_banking_transactions, rsg_economy_*, rsg_anticheat_log, rsg_dealership_*, rsg_admin_bans, rsg_admin_logs) and server.cfg.
 
 ## Voice
 rsg-voice uses Enhanced's server-side voice API, so server.cfg only needs `voice_internal`.
