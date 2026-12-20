@@ -3,7 +3,7 @@ $onesync: on
 name: RSG Framework
 version: 1.6.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, oxmysql and bob74_ipl.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-cayoperico, oxmysql and bob74_ipl.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -117,6 +117,10 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-reputation
     ref: main
     dest: ./resources/[framework]/rsg-reputation
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-cayoperico
+    ref: main
+    dest: ./resources/[framework]/rsg-cayoperico
 
   # Server config
   - action: download_file
@@ -129,7 +133,7 @@ tasks:
 
   # Database tables: every table the framework uses (rsg_characters, rsg_outfits, rsg_stashes).
   # rsg-core first, as rsg-character cleans rsg_outfits against rsg_characters.
-  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds rsg_banking_transactions. rsg-admin adds rsg_admin_bans, rsg_admin_logs and rsg_admin_locations. rsg-casino adds rsg_casino_state, rsg_casino_wheel and rsg_casino_wheel_cars. rsg-reputation adds rsg_reputation and rsg_reputation_log. rsg-core adds rsg_core_settings. rsg-economy adds rsg_economy_state, rsg_economy_demand, rsg_economy_ledger and rsg_economy_history. rsg-anticheat adds rsg_anticheat_log. rsg-dealership adds rsg_dealership_state, rsg_dealership_stock, rsg_dealership_imports and rsg_dealership_vehicles. rsg-hud, rsg-voice, rsg-taxi, rsg-weather and rsg-target have no tables.
+  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds rsg_banking_transactions. rsg-admin adds rsg_admin_bans, rsg_admin_logs and rsg_admin_locations. rsg-casino adds rsg_casino_state, rsg_casino_wheel and rsg_casino_wheel_cars. rsg-reputation adds rsg_reputation and rsg_reputation_log. rsg-core adds rsg_core_settings. rsg-economy adds rsg_economy_state, rsg_economy_demand, rsg_economy_ledger and rsg_economy_history. rsg-anticheat adds rsg_anticheat_log. rsg-dealership adds rsg_dealership_state, rsg_dealership_stock, rsg_dealership_imports and rsg_dealership_vehicles. rsg-hud, rsg-voice, rsg-taxi, rsg-weather, rsg-target and rsg-cayoperico have no tables.
   - action: query_database
     file: ./resources/[framework]/rsg-core/sql/rsg-core.sql
   - action: query_database
