@@ -5,6 +5,7 @@
 |---|---|
 | mapmanager | citizenfx/cfx-server-data, pinned commit |
 | oxmysql | latest overextended/oxmysql release |
+| screencapture | latest itschip/screencapture release, in `[standalone]` |
 | bob74_ipl | qbcore-fivem/bob74_ipl, `master` branch |
 | rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-hud, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel | Rexshack-FiveM, `main` branch |
 | server.cfg | Rexshack-FiveM/txAdminRecipe, `main` branch |

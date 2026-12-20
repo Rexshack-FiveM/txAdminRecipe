@@ -30,6 +30,14 @@ tasks:
     src: ./tmp/oxmysql.zip
     dest: ./resources/[standalone]
 
+  # screencapture (captures screenshots of a player's game, itschip/screencapture)
+  - action: download_file
+    url: https://github.com/itschip/screencapture/releases/latest/download/screencapture.zip
+    path: ./tmp/screencapture.zip
+  - action: unzip
+    src: ./tmp/screencapture.zip
+    dest: ./resources/[standalone]
+
   # bob74_ipl (map interiors)
   - action: download_github
     src: https://github.com/Bob74/bob74_ipl
