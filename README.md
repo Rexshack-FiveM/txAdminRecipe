@@ -28,3 +28,6 @@ See DOCS.md for what the recipe needs.
 
 ## Discord logs
 All RSG resources log through rsg-core. In `server.cfg`, remove the `#` from `set rsg_webhook` and add your Discord webhook URL (use `set`, never `setr`). One URL covers everything; add `set rsg_webhook_<channel>` lines (core, character, inventory, voice, phone, taxi, banking, admin, weather) to split logs. Check with `/webhooktest`. See the rsg-core DOCS.md.
+
+## rsg-hud 1.2.0
+The recipe imports `rsg-hud/sql/rsg-hud.sql` (table `rsg_hud_settings`), and server.cfg sets `setr game_enableFlyThroughWindscreen true` for the seatbelt. Existing servers should add that line themselves.
