@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.10.0
+version: 1.11.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -80,6 +80,10 @@ tasks:
     ref: main
     dest: ./resources/[framework]/rsg-tow
   - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-business
+    ref: main
+    dest: ./resources/[framework]/rsg-business
+  - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-banking
     ref: main
     dest: ./resources/[framework]/rsg-banking
@@ -145,7 +149,7 @@ tasks:
 
   # Database tables: every table the framework uses (rsg_characters, rsg_outfits, rsg_face_presets, rsg_stashes).
   # rsg-core first, as rsg-character cleans rsg_outfits against rsg_characters.
-  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds the rsg_banking_* tables. rsg-admin adds rsg_admin_bans, rsg_admin_logs and rsg_admin_locations. rsg-casino adds rsg_casino_state, rsg_casino_wheel and rsg_casino_wheel_cars. rsg-reputation adds rsg_reputation and rsg_reputation_log. rsg-core adds rsg_core_settings. rsg-economy adds rsg_economy_state, rsg_economy_demand, rsg_economy_ledger and rsg_economy_history. rsg-anticheat adds rsg_anticheat_log. rsg-dealership adds rsg_dealership_state, rsg_dealership_stock, rsg_dealership_imports and rsg_dealership_vehicles. rsg-hud adds rsg_hud_settings. rsg-voice, rsg-taxi, rsg-pizza, rsg-tow, rsg-weather, rsg-target, rsg-screenshot, rsg-cayoperico and rsg-ipl have no tables.
+  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds the rsg_banking_* tables. rsg-admin adds rsg_admin_bans, rsg_admin_logs and rsg_admin_locations. rsg-casino adds rsg_casino_state, rsg_casino_wheel and rsg_casino_wheel_cars. rsg-reputation adds rsg_reputation and rsg_reputation_log. rsg-core adds rsg_core_settings. rsg-economy adds rsg_economy_state, rsg_economy_demand, rsg_economy_ledger and rsg_economy_history. rsg-anticheat adds rsg_anticheat_log. rsg-dealership adds rsg_dealership_state, rsg_dealership_stock, rsg_dealership_imports and rsg_dealership_vehicles. rsg-hud adds rsg_hud_settings. rsg-business adds rsg_business, rsg_business_staff and rsg_business_log. rsg-voice, rsg-taxi, rsg-pizza, rsg-tow, rsg-weather, rsg-target, rsg-screenshot, rsg-cayoperico and rsg-ipl have no tables.
   - action: query_database
     file: ./resources/[framework]/rsg-core/sql/rsg-core.sql
   - action: query_database
@@ -170,6 +174,8 @@ tasks:
     file: ./resources/[framework]/rsg-casino/sql/rsg-casino.sql
   - action: query_database
     file: ./resources/[framework]/rsg-reputation/sql/rsg-reputation.sql
+  - action: query_database
+    file: ./resources/[framework]/rsg-business/sql/rsg-business.sql
 
   - action: remove_path
     path: ./tmp
