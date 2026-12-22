@@ -2,7 +2,7 @@
 
 > **For FiveM for GTA V Enhanced only** (`cfx-server`), not FiveM Legacy. Not yet tested on a live server.
 
-Installs mapmanager, the latest oxmysql, rsg-ipl, rsg-voice, rsg-core, rsg-character, rsg-inventory, rsg-hud, rsg-phone, rsg-taxi, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, all database tables (rsg_characters, rsg_core_settings, rsg_outfits, rsg_face_presets, rsg_stashes, rsg_items, rsg_phone_*, rsg_banking_*, rsg_economy_*, rsg_anticheat_log, rsg_dealership_*, rsg_admin_bans, rsg_admin_logs, rsg_admin_locations, rsg_casino_state, rsg_casino_wheel, rsg_casino_wheel_cars, rsg_reputation, rsg_reputation_log) and server.cfg.
+Installs mapmanager, the latest oxmysql, rsg-ipl, rsg-voice, rsg-core, rsg-character, rsg-inventory, rsg-hud, rsg-phone, rsg-taxi, rsg-pizza, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, all database tables (rsg_characters, rsg_core_settings, rsg_outfits, rsg_face_presets, rsg_stashes, rsg_items, rsg_phone_*, rsg_banking_*, rsg_economy_*, rsg_anticheat_log, rsg_dealership_*, rsg_admin_bans, rsg_admin_logs, rsg_admin_locations, rsg_casino_state, rsg_casino_wheel, rsg_casino_wheel_cars, rsg_reputation, rsg_reputation_log) and server.cfg.
 
 ## Voice
 rsg-voice uses Enhanced's server-side voice API, so server.cfg only needs `voice_internal`.
@@ -16,7 +16,7 @@ Use a new, empty server data folder and database.
 4. Save and start the server.
 
 ## Manual install
-1. Put `mapmanager`, `oxmysql`, `rsg-ipl`, `rsg-voice`, `rsg-core`, `rsg-character`, `rsg-inventory`, `rsg-hud`, `rsg-phone`, `rsg-taxi`, `rsg-banking`, `rsg-economy`, `rsg-weather`, `rsg-admin`, `rsg-anticheat`, `rsg-dealership`, `rsg-target` and `rsg-fuel` in `resources`.
+1. Put `mapmanager`, `oxmysql`, `rsg-ipl`, `rsg-voice`, `rsg-core`, `rsg-character`, `rsg-inventory`, `rsg-hud`, `rsg-phone`, `rsg-taxi`, `rsg-pizza`, `rsg-banking`, `rsg-economy`, `rsg-weather`, `rsg-admin`, `rsg-anticheat`, `rsg-dealership`, `rsg-target` and `rsg-fuel` in `resources`.
 2. Import `rsg-core/sql/rsg-core.sql`, `rsg-character/sql/rsg-character.sql` and `rsg-inventory/sql/rsg-inventory.sql`, `rsg-phone/sql/rsg-phone.sql`, `rsg-banking/sql/rsg-banking.sql` and `rsg-admin/sql/rsg-admin.sql` (optional: the tables are also created automatically).
 3. Copy `server.cfg`, replacing the `{{...}}` values and `RSG_DB_CONNECTION`.
 
@@ -27,7 +27,7 @@ See DOCS.md for what the recipe needs.
 - https://rexshack.tebex.store
 
 ## Discord logs
-All RSG resources log through rsg-core. In `server.cfg`, remove the `#` from `set rsg_webhook` and add your Discord webhook URL (use `set`, never `setr`). One URL covers everything; add `set rsg_webhook_<channel>` lines (core, character, inventory, voice, phone, taxi, banking, admin, weather) to split logs. Check with `/webhooktest`. See the rsg-core DOCS.md.
+All RSG resources log through rsg-core. In `server.cfg`, remove the `#` from `set rsg_webhook` and add your Discord webhook URL (use `set`, never `setr`). One URL covers everything; add `set rsg_webhook_<channel>` lines (core, character, inventory, voice, phone, taxi, pizza, banking, admin, weather) to split logs. Check with `/webhooktest`. See the rsg-core DOCS.md.
 
 ## rsg-hud 1.2.0
 The recipe imports `rsg-hud/sql/rsg-hud.sql` (table `rsg_hud_settings`), and server.cfg sets `setr game_enableFlyThroughWindscreen true` for the seatbelt. Existing servers should add that line themselves.
