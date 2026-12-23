@@ -71,110 +71,164 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-taxi
     ref: main
     dest: ./resources/[framework]/rsg-taxi
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-pizza
     ref: main
     dest: ./resources/[framework]/rsg-pizza
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-tow
     ref: main
     dest: ./resources/[framework]/rsg-tow
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-salvage
     ref: main
     dest: ./resources/[framework]/rsg-salvage
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-garbage
     ref: main
     dest: ./resources/[framework]/rsg-garbage
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-medic
     ref: main
     dest: ./resources/[framework]/rsg-medic
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-stashhouse
     ref: main
     dest: ./resources/[framework]/rsg-stashhouse
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-storerobbery
     ref: main
     dest: ./resources/[framework]/rsg-storerobbery
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-streetdealer
     ref: main
     dest: ./resources/[framework]/rsg-streetdealer
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-securityvan
     ref: main
     dest: ./resources/[framework]/rsg-securityvan
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-cartheft
     ref: main
     dest: ./resources/[framework]/rsg-cartheft
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-casinoheist
     ref: main
     dest: ./resources/[framework]/rsg-casinoheist
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-jewelheist
     ref: main
     dest: ./resources/[framework]/rsg-jewelheist
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-paletoheist
     ref: main
     dest: ./resources/[framework]/rsg-paletoheist
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-business
     ref: main
     dest: ./resources/[framework]/rsg-business
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-banking
     ref: main
     dest: ./resources/[framework]/rsg-banking
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-economy
     ref: main
     dest: ./resources/[framework]/rsg-economy
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-weather
     ref: main
     dest: ./resources/[framework]/rsg-weather
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-admin
     ref: main
     dest: ./resources/[framework]/rsg-admin
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-anticheat
     ref: main
     dest: ./resources/[framework]/rsg-anticheat
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-dealership
     ref: main
     dest: ./resources/[framework]/rsg-dealership
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-customs
     ref: main
     dest: ./resources/[framework]/rsg-customs
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-target
     ref: main
     dest: ./resources/[framework]/rsg-target
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-fuel
     ref: main
     dest: ./resources/[framework]/rsg-fuel
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-casino
     ref: main
     dest: ./resources/[framework]/rsg-casino
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-reputation
     ref: main
     dest: ./resources/[framework]/rsg-reputation
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-screenshot
     ref: main
     dest: ./resources/[framework]/rsg-screenshot
+  - action: waste_time
+    seconds: 3
   - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-cayoperico
     ref: main
