@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.28.0
+version: 1.29.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-police, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-securityvan, rsg-cartheft, rsg-casinoheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-customs, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-police, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-securityvan, rsg-cartheft, rsg-casinoheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-customs, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -137,6 +137,12 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-doorlock
     ref: main
     dest: ./resources/[framework]/rsg-doorlock
+  - action: waste_time
+    seconds: 3
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-chat
+    ref: main
+    dest: ./resources/[framework]/rsg-chat
   - action: waste_time
     seconds: 3
   - action: download_github
@@ -326,6 +332,8 @@ tasks:
     file: ./resources/[framework]/rsg-police/sql/rsg-police.sql
   - action: query_database
     file: ./resources/[framework]/rsg-doorlock/sql/rsg-doorlock.sql
+  - action: query_database
+    file: ./resources/[framework]/rsg-chat/sql/rsg-chat.sql
   - action: query_database
     file: ./resources/[framework]/rsg-jobcentre/sql/rsg-jobcentre.sql
 
