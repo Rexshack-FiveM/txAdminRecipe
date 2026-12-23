@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.29.2
+version: 1.30.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-police, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-securityvan, rsg-cartheft, rsg-casinoheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-customs, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-police, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-drugs, rsg-securityvan, rsg-cartheft, rsg-casinoheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-customs, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -164,6 +164,12 @@ tasks:
   - action: waste_time
     seconds: 3
   - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-drugs
+    ref: main
+    dest: ./resources/[framework]/rsg-drugs
+  - action: waste_time
+    seconds: 3
+  - action: download_github
     src: https://github.com/Rexshack-FiveM/rsg-securityvan
     ref: main
     dest: ./resources/[framework]/rsg-securityvan
@@ -293,7 +299,7 @@ tasks:
 
   # Database tables: every table the framework uses (rsg_characters, rsg_outfits, rsg_face_presets, rsg_stashes).
   # rsg-core first, as rsg-character cleans rsg_outfits against rsg_characters.
-  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds the rsg_banking_* tables. rsg-admin adds rsg_admin_bans, rsg_admin_logs and rsg_admin_locations. rsg-casino adds rsg_casino_state, rsg_casino_wheel and rsg_casino_wheel_cars. rsg-reputation adds rsg_reputation and rsg_reputation_log. rsg-police adds rsg_police_records and rsg_police_jail. rsg-doorlock adds rsg_doorlock_doors. rsg-jobcentre adds rsg_jobcentre_staff, rsg_jobcentre_applications, rsg_jobcentre_holidays, rsg_jobcentre_reviews, rsg_jobcentre_reports and rsg_jobcentre_settings. rsg-housing adds rsg_housing_homes, rsg_housing_keys, rsg_housing_cars, rsg_housing_storage and rsg_housing_payouts. rsg-core adds rsg_core_settings. rsg-economy adds rsg_economy_state, rsg_economy_demand, rsg_economy_ledger and rsg_economy_history. rsg-anticheat adds rsg_anticheat_log. rsg-dealership adds rsg_dealership_state, rsg_dealership_stock, rsg_dealership_imports and rsg_dealership_vehicles. rsg-customs adds rsg_customs_vehicles. rsg-hud adds rsg_hud_settings. rsg-business adds rsg_business, rsg_business_staff and rsg_business_log. rsg-garbage adds rsg_garbage_players, rsg_garbage_days, rsg_garbage_prizes and rsg_garbage_settings. rsg-streetdealer adds rsg_streetdealer_sales. rsg-voice, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-medic, rsg-mechanic, rsg-realestate, rsg-stashhouse, rsg-weather, rsg-target, rsg-screenshot, rsg-cayoperico and rsg-ipl have no tables.
+  # rsg-phone adds the rsg_phone_* tables. rsg-banking adds the rsg_banking_* tables. rsg-admin adds rsg_admin_bans, rsg_admin_logs and rsg_admin_locations. rsg-casino adds rsg_casino_state, rsg_casino_wheel and rsg_casino_wheel_cars. rsg-reputation adds rsg_reputation and rsg_reputation_log. rsg-police adds rsg_police_records and rsg_police_jail. rsg-doorlock adds rsg_doorlock_doors. rsg-jobcentre adds rsg_jobcentre_staff, rsg_jobcentre_applications, rsg_jobcentre_holidays, rsg_jobcentre_reviews, rsg_jobcentre_reports and rsg_jobcentre_settings. rsg-housing adds rsg_housing_homes, rsg_housing_keys, rsg_housing_cars, rsg_housing_storage and rsg_housing_payouts. rsg-core adds rsg_core_settings. rsg-economy adds rsg_economy_state, rsg_economy_demand, rsg_economy_ledger and rsg_economy_history. rsg-anticheat adds rsg_anticheat_log. rsg-dealership adds rsg_dealership_state, rsg_dealership_stock, rsg_dealership_imports and rsg_dealership_vehicles. rsg-customs adds rsg_customs_vehicles. rsg-hud adds rsg_hud_settings. rsg-business adds rsg_business, rsg_business_staff and rsg_business_log. rsg-garbage adds rsg_garbage_players, rsg_garbage_days, rsg_garbage_prizes and rsg_garbage_settings. rsg-streetdealer adds rsg_streetdealer_sales. rsg-drugs adds rsg_drugs_labs and rsg_drugs_keys. rsg-voice, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-medic, rsg-mechanic, rsg-realestate, rsg-stashhouse, rsg-weather, rsg-target, rsg-screenshot, rsg-cayoperico and rsg-ipl have no tables.
   - action: query_database
     file: ./resources/[framework]/rsg-core/sql/rsg-core.sql
   - action: query_database
@@ -328,6 +334,8 @@ tasks:
     file: ./resources/[framework]/rsg-garbage/sql/rsg-garbage.sql
   - action: query_database
     file: ./resources/[framework]/rsg-streetdealer/sql/rsg-streetdealer.sql
+  - action: query_database
+    file: ./resources/[framework]/rsg-drugs/sql/rsg-drugs.sql
   - action: query_database
     file: ./resources/[framework]/rsg-police/sql/rsg-police.sql
   - action: query_database
