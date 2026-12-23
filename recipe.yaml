@@ -1,7 +1,7 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.29.0
+version: 1.29.1
 author: RexShack
 description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-police, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-securityvan, rsg-cartheft, rsg-casinoheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-customs, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
 
