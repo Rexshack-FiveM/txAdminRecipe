@@ -1,9 +1,9 @@
 $engine: 3
 $onesync: on
 name: RSG Framework
-version: 1.33.0
+version: 1.34.0
 author: RexShack
-description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-police, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-nightclubs, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-drugs, rsg-securityvan, rsg-cartheft, rsg-casinoheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-customs, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
+description: FiveM for GTA V Enhanced server with rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-phone, rsg-taxi, rsg-pizza, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-mechanic, rsg-police, rsg-drone, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-nightclubs, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-drugs, rsg-securityvan, rsg-cartheft, rsg-casinoheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-customs, rsg-target, rsg-fuel, rsg-casino, rsg-reputation, rsg-screenshot, rsg-cayoperico, rsg-ipl and oxmysql.
 
 tasks:
   # Database first, as it is the most likely step to fail
@@ -113,6 +113,12 @@ tasks:
     src: https://github.com/Rexshack-FiveM/rsg-police
     ref: main
     dest: ./resources/[framework]/rsg-police
+  - action: waste_time
+    seconds: 3
+  - action: download_github
+    src: https://github.com/Rexshack-FiveM/rsg-drone
+    ref: main
+    dest: ./resources/[framework]/rsg-drone
   - action: waste_time
     seconds: 3
   - action: download_github
