@@ -5,7 +5,7 @@
 |---|---|
 | mapmanager | citizenfx/cfx-server-data, pinned commit |
 | oxmysql | latest overextended/oxmysql release |
-| rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-hud, rsg-phone, rsg-taxi, rsg-pizza, rsg-newspaper, rsg-forklift, rsg-armouredvan, rsg-medcourier, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-firefighter, rsg-mechanic, rsg-police, rsg-anpr, rsg-sirens, rsg-cctv, rsg-drone, rsg-hunting, rsg-fishing, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-nightclubs, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-drugs, rsg-securityvan, rsg-cartheft, rsg-hotwire, rsg-getaway, rsg-smuggling, rsg-races, rsg-carmeet, rsg-chopshop, rsg-weaponplant, rsg-importexport, rsg-gangs, rsg-puzzles, rsg-casinoheist, rsg-kortzheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-garages, rsg-customs, rsg-carwash, rsg-weedshop, rsg-helitours, rsg-target, rsg-fuel, rsg-screenshot, rsg-cayoperico, rsg-ipl | Rexshack-FiveM, `main` branch |
+| rsg-core, rsg-character, rsg-inventory, rsg-voice, rsg-hud, rsg-phone, rsg-taxi, rsg-pizza, rsg-newspaper, rsg-forklift, rsg-armouredvan, rsg-medcourier, rsg-tow, rsg-salvage, rsg-garbage, rsg-medic, rsg-firefighter, rsg-mechanic, rsg-police, rsg-anpr, rsg-sirens, rsg-cctv, rsg-drone, rsg-hunting, rsg-fishing, rsg-jobcentre, rsg-housing, rsg-realestate, rsg-doorlock, rsg-chat, rsg-nightclubs, rsg-stashhouse, rsg-storerobbery, rsg-streetdealer, rsg-drugs, rsg-securityvan, rsg-cartheft, rsg-hotwire, rsg-vehicledamage, rsg-getaway, rsg-smuggling, rsg-races, rsg-carmeet, rsg-chopshop, rsg-weaponplant, rsg-importexport, rsg-gangs, rsg-puzzles, rsg-casinoheist, rsg-kortzheist, rsg-jewelheist, rsg-paletoheist, rsg-business, rsg-banking, rsg-economy, rsg-weather, rsg-admin, rsg-anticheat, rsg-dealership, rsg-garages, rsg-customs, rsg-carwash, rsg-weedshop, rsg-helitours, rsg-target, rsg-fuel, rsg-screenshot, rsg-cayoperico, rsg-ipl | Rexshack-FiveM, `main` branch |
 | server.cfg | Rexshack-FiveM/txAdminRecipe, `main` branch |
 
 All Rexshack-FiveM repos must be public, with `fxmanifest.lua` at the repo root.
@@ -60,3 +60,6 @@ Adds rsg-hotwire (after rsg-cartheft in server.cfg). It has no tables.
 
 ## 1.58.0: brightness of the emergency lights
 rsg-sirens 1.1.0 has a table, `rsg_sirens_settings`. The recipe imports it.
+
+## 1.59.0: realistic vehicle damage
+Adds rsg-vehicledamage (after rsg-hotwire in server.cfg). It has no tables.
