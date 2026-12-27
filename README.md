@@ -27,7 +27,7 @@ See DOCS.md for what the recipe needs.
 - https://rexshack.tebex.store
 
 ## Discord logs
-All RSG resources log through rsg-core. In `server.cfg`, remove the `#` from `set rsg_webhook` and add your Discord webhook URL (use `set`, never `setr`). One URL covers everything; add `set rsg_webhook_<channel>` lines (core, character, inventory, voice, phone, taxi, pizza, newspaper, forklift, armouredvan, medcourier, tow, salvage, garbage, medic, firefighter, mechanic, police, anpr, drone, hunting, fishing, dj, stashhouse, storerobbery, streetdealer, drugs, securityvan, cartheft, hotwire, getaway, smuggling, races, carmeet, chopshop, weaponplant, importexport, gangs, garages, cctv, casinoheist, kortzheist, jewelheist, paletoheist, customs, carwash, business, banking, admin, weather) to split logs. Check with `/webhooktest`. See the rsg-core DOCS.md.
+All RSG resources log through rsg-core. In `server.cfg`, remove the `#` from `set rsg_webhook` and add your Discord webhook URL (use `set`, never `setr`). One URL covers everything; add `set rsg_webhook_<channel>` lines (core, character, inventory, voice, phone, taxi, pizza, newspaper, forklift, armouredvan, medcourier, tow, salvage, garbage, medic, firefighter, mechanic, police, sirens, anpr, drone, hunting, fishing, dj, stashhouse, storerobbery, streetdealer, drugs, securityvan, cartheft, hotwire, getaway, smuggling, races, carmeet, chopshop, weaponplant, importexport, gangs, garages, cctv, casinoheist, kortzheist, jewelheist, paletoheist, customs, carwash, business, banking, admin, weather) to split logs. Check with `/webhooktest`. See the rsg-core DOCS.md.
 
 ## rsg-hud 1.2.0
 The recipe imports `rsg-hud/sql/rsg-hud.sql` (table `rsg_hud_settings`), and server.cfg sets `setr game_enableFlyThroughWindscreen true` for the seatbelt. Existing servers should add that line themselves.
@@ -64,3 +64,6 @@ Adds rsg-carmeet (after rsg-races in server.cfg) and its tables.
 
 ## 1.57.0: locked street cars
 Adds rsg-hotwire (after rsg-cartheft in server.cfg). It has no tables.
+
+## 1.58.0: brightness of the emergency lights
+rsg-sirens 1.1.0 has a table, `rsg_sirens_settings`. The recipe imports it.
