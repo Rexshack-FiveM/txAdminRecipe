@@ -63,3 +63,6 @@ rsg-sirens 1.1.0 has a table, `rsg_sirens_settings`. The recipe imports it.
 
 ## 1.59.0: realistic vehicle damage
 Adds rsg-vehicledamage (after rsg-hotwire in server.cfg). It has no tables.
+
+## 1.60.0: custom number plates
+rsg-dealership 1.15.0 has a new table, `rsg_dealership_plates`. It is in the `sql/rsg-dealership.sql` that the recipe already imports.
