@@ -98,3 +98,6 @@ Adds rsg-gizmo (after rsg-target in server.cfg). It has no tables.
 
 ## 1.70.0: arcades
 Adds rsg-arcade (after rsg-helitours in server.cfg) with the tables `rsg_arcade`, `rsg_arcade_team` and `rsg_arcade_log`.
+
+## License
+Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3). This covers the recipe itself. The resources it downloads have their own licences: every rsg resource is GPLv3, except rsg-ipl, which is MIT.
