@@ -102,5 +102,8 @@ Adds rsg-arcade (after rsg-helitours in server.cfg) with the tables `rsg_arcade`
 ## 1.71.0: outdoor weed
 Adds rsg-outdoorweed (after rsg-drugs in server.cfg) with the table `rsg_outdoorweed`.
 
+## 1.72.0: video doorbells
+rsg-housing 1.4.0 adds the table `rsg_housing_visits`. It needs rsg-voice 1.5.0 and rsg-phone 1.24.0.
+
 ## License
 Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3). This covers the recipe itself. The resources it downloads have their own licences: every rsg resource is GPLv3, except rsg-ipl, which is MIT.
